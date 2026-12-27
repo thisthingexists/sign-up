@@ -1,11 +1,123 @@
+@import url('https://fonts.googleapis.com/css2?family=Metal+Mania&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Afacad+Flux:wght@100..1000&display=swap');
+
 body {
-    display: flex;
-    flex-direction: row;
-    margin: 0;
-    padding: 0;
+  display: flex;
+  flex-direction: row;
+  margin: 0;
+  padding: 0;
+  font-family: "Afacad Flux", sans-serif;
+  font-weight: 400;
 }
 
 #raven {
-    width: 40vw;
-    height: 100dvh;
+  width: 40vw;
+  height: 100dvh;
+}
+
+.image-container {
+  position: relative;
+  display: inline-block;
+}
+
+.overlay-text {
+  position: absolute;
+  top: 90%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-family: "Metal Mania", system-ui;
+  font-size: 50px;
+  font-weight: 400;
+}
+
+.itemdiv{
+  display: flex;
+  flex-direction: column;
+}
+
+.contactdiv,
+.passworddiv,
+.namediv{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+}
+
+#ldt{
+  font-size: 24px;
+  font-weight: 500;
+}
+
+#wth {
+  font-weight: 500;
+  font-size: 24px;
+}
+
+.texts{
+  font-size: 18px;
+}
+#textside{
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    
+}
+
+.top-text {
+    flex: 1;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: space-evenly;
+    background-color: rgb(226, 223, 218)
+}
+
+.formdiv {
+    flex: 1;
+    padding: 10px;
+}
+
+#logintext{
+  color: rgb(88, 83, 75);
+}
+.submit-div{
+    flex: 1;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(226, 223, 218);
+    gap: 20px;
+}
+
+#loginbtn {
+  display: inline-block;
+  width: fit-content;
+  padding: 0.65rem 1.5rem;
+  white-space: nowrap;
+  border-radius: 5px;
+  border: 1px solid rgb(137, 102, 43);
+  background-color: rgb(202, 170, 114);
+  color: #222;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+#loginbtn:hover {
+  background-color: #fff;
+  border-color: rgb(226, 223, 218);
+}
+
+#loginbtn:active {
+  transform: scale(0.98);
+}
+
+input:user-valid {
+  border-color: green;
+}
+
+input:user-invalid {
+  border-color: red;
 }
